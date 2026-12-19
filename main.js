@@ -6,7 +6,7 @@
     root.lang = lang;
     root.dir = lang === "ar" ? "rtl" : "ltr";
     localStorage.setItem("lang", lang);
-    document.title = lang === "ar" ? "همام ياسين · Hummam Yassin" : "Hummam Yassin · همام ياسين";
+    document.title = lang === "ar" ? "هُمام ياسين · Hummam Yassin" : "Hummam Yassin · هُمام ياسين";
   }
   setLang(root.lang === "ar" ? "ar" : "en");
   btn.addEventListener("click", function () { setLang(root.lang === "ar" ? "en" : "ar"); });

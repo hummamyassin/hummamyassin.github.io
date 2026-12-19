@@ -13,6 +13,7 @@
   --pad: clamp(20px, 5vw, 48px);
   --f-lat: "Schibsted Grotesk", system-ui, sans-serif;
   --f-ar: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --f-name-ar: "Readex Pro", "IBM Plex Sans Arabic", sans-serif;
   --f-mono: "JetBrains Mono", ui-monospace, monospace;
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
@@ -86,21 +87,29 @@ html[lang="en"] [data-ar], html[lang="ar"] [data-en] { display: none !important;
   border: 1px solid var(--line); box-shadow: 0 30px 60px -36px rgba(20,22,30,.4);
 }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
-.hero .hero-name { font-size: clamp(48px, 7.4vw, 104px); }
-html[lang="ar"] .hero .hero-name { line-height: 1.25; row-gap: .12em; }
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-photo { order: -1; width: 128px; border-radius: 20px; }
 }
 .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--ink-2); font-size: 15px; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 4px color-mix(in srgb, var(--live) 18%, transparent); }
-.hero-name {
-  margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .35em;
-  font-size: clamp(48px, 9vw, 120px); line-height: .98; letter-spacing: -0.045em; font-weight: 800;
+.hero-name { margin-top: 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; font-weight: 800; }
+.n-en, .n-ar { display: block; line-height: 1.05; }
+.n-en { font-family: var(--f-lat); letter-spacing: -0.04em; }
+.n-ar { font-family: var(--f-name-ar); letter-spacing: 0; }
+/* Primary name: the page language */
+html[lang="en"] .n-en, html[lang="ar"] .n-ar { order: 1; color: var(--ink); }
+html[lang="en"] .n-en { font-size: clamp(42px, 5.4vw, 78px); font-weight: 800; }
+html[lang="ar"] .n-ar { font-size: clamp(38px, 4.6vw, 64px); font-weight: 600; line-height: 1.3; }
+@media (min-width: 861px) { .n-en, .n-ar { white-space: nowrap; } }
+/* Secondary name: small, quiet, after a short rule */
+html[lang="en"] .n-ar, html[lang="ar"] .n-en {
+  order: 2; display: flex; align-items: center; gap: 14px;
+  color: var(--ink-3); font-size: clamp(20px, 2vw, 26px); letter-spacing: 0;
 }
-.n-ar { font-family: var(--f-ar); font-weight: 600; letter-spacing: 0; color: var(--ink-3); font-size: .62em; }
-html[lang="ar"] .n-en { order: 2; color: var(--ink-3); font-size: .5em; font-weight: 700; letter-spacing: -0.03em; }
-html[lang="ar"] .n-ar { order: 1; color: var(--ink); font-size: 1em; font-weight: 700; }
+html[lang="en"] .n-ar { font-weight: 500; line-height: 1.5; }
+html[lang="ar"] .n-en { font-weight: 600; letter-spacing: -0.01em; }
+html[lang="en"] .n-ar::before, html[lang="ar"] .n-en::before { content: ""; width: 36px; height: 1.5px; background: var(--line); flex: none; }
 .hero-role { margin-top: 26px; max-width: 34ch; font-size: clamp(20px, 2.3vw, 27px); line-height: 1.4; color: var(--ink-2); }
 html[lang="ar"] .hero-role { max-width: 36ch; line-height: 1.65; }
 .hero-cta { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
