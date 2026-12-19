@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hummam Yassin · همام ياسين</title>
+  <meta name="description" content="Hummam Yassin, computer engineer in Amman, Jordan. Cloud, networking and software. Projects: FISST, Sunbulat Al-Khair, VAELORA.">
+  <meta property="og:title" content="Hummam Yassin · همام ياسين">
+  <meta property="og:description" content="Computer engineer in Amman. Cloud, networking and software, with products running live.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f4f2ec">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("lang");
+      var lang = saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work"><span data-en>Skip to projects</span><span data-ar>انتقل إلى المشاريع</span></a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="mark" href="#" aria-label="Hummam Yassin">
+        <span class="mark-box">HY</span>
+        <span class="mark-name"><span data-en>Hummam Yassin</span><span data-ar>همام ياسين</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work"><span data-en>Work</span><span data-ar>المشاريع</span></a>
+        <a href="#about"><span data-en>About</span><span data-ar>عنّي</span></a>
+        <a href="#contact"><span data-en>Contact</span><span data-ar>تواصل</span></a>
+      </nav>
+      <button class="lang" type="button" id="langBtn" aria-label="Switch language">
+        <span data-en lang="ar">العربية</span><span data-ar lang="en">English</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero wrap">
+      <p class="eyebrow reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-en>Amman, Jordan · open to work</span><span data-ar>عمّان، الأردن · متاح للعمل</span>
+      </p>
+      <h1 class="hero-name reveal">
+        <span class="n-en">Hummam Yassin</span>
+        <span class="n-ar" lang="ar">همام ياسين</span>
+      </h1>
+      <p class="hero-role reveal">
+        <span data-en>Computer engineer working across cloud, networking and software. I build products and keep them running in production.</span>
+        <span data-ar>مهندس حاسوب، شغلي بين السحابة والشبكات والبرمجيات. ببني منتجات وبضل متابعها وهي شغّالة.</span>
+      </p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-ink" href="#work"><span data-en>See the projects</span><span data-ar>شوف المشاريع</span><span class="arr" aria-hidden="true">↓</span></a>
+        <a class="btn btn-line" href="assets/Hummam_Yassin_CV.pdf" download><span data-en>Download CV</span><span data-ar>نزّل السيرة الذاتية</span></a>
+      </div>
+
+      <dl class="facts reveal">
+        <div><dt><span data-en>Live products</span><span data-ar>منتجات شغّالة</span></dt><dd>3</dd></div>
+        <div><dt><span data-en>Languages they speak</span><span data-ar>لغات الواجهة</span></dt><dd><span data-en>AR · EN</span><span data-ar>عربي · إنجليزي</span></dd></div>
+        <div><dt><span data-en>Degree</span><span data-ar>الشهادة</span></dt><dd><span data-en>B.Sc. Computer Eng.</span><span data-ar>بكالوريوس هندسة حاسوب</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="work">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-num">01</p>
+          <h2><span data-en>Selected work</span><span data-ar>مشاريع مختارة</span></h2>
+          <p class="sec-sub"><span data-en>What each one does and who it is for. Code lives on GitHub where it is public.</span><span data-ar>شو بيعمل كل مشروع ولمين. الكود موجود على GitHub للمشاريع العامّة.</span></p>
+        </div>
+
+        <!-- FISST -->
+        <article class="proj" id="fisst">
+          <div class="proj-text">
+            <div class="proj-meta">
+              <span class="tag tag-live"><i aria-hidden="true"></i><span data-en>Live</span><span data-ar>شغّال</span></span>
+              <span class="tag"><span data-en>My product · SaaS</span><span data-ar>منتجي · منصة اشتراكات</span></span>
+              <span class="tag">2026</span>
+            </div>
+            <h3>FISST</h3>
+            <p class="proj-lede">
+              <span data-en>A workspace for companies that bid on tenders: price from your own catalog, send a professional quotation in Arabic or English, and see the real profit behind every tender.</span>
+              <span data-ar>منصة للشركات اللي بتدخل عطاءات: بتسعّر من كتالوجك، وبتبعت عرض سعر مرتّب بالعربي أو الإنجليزي، وبتشوف الربح الحقيقي ورا كل عطاء.</span>
+            </p>
+            <ul class="points">
+              <li><span data-en>Each company gets its own space, with Manager and Employee roles</span><span data-ar>كل شركة إلها مساحتها الخاصة، مع صلاحيات مدير وموظف</span></li>
+              <li><span data-en>Quotations on the company letterhead, exported to PDF, Word and Excel or emailed from the app</span><span data-ar>عروض أسعار على ورق الشركة، بتطلع PDF وWord وExcel أو بتنبعت بالإيميل من المنصة</span></li>
+              <li><span data-en>Cost and margin visible to Managers only</span><span data-ar>التكلفة وهامش الربح بيشوفهم المدير بس</span></li>
+              <li><span data-en>Deadline reminders, notifications, daily backups and uptime checks</span><span data-ar>تذكير بمواعيد التسليم، وإشعارات، ونسخ احتياطي يومي، ومراقبة للموقع</span></li>
+            </ul>
+            <p class="role"><span data-en><b>My part:</b> everything. Idea, product, design, build, launch on fisst.app in December 2026.</span><span data-ar><b>دوري:</b> كل إشي، من الفكرة والتصميم والبناء لحد الإطلاق على fisst.app بكانون الأول 2026.</span></p>
+            <div class="links">
+              <a class="link" href="https://fisst.app" target="_blank" rel="noopener"><span data-en>Visit fisst.app</span><span data-ar>زور fisst.app</span><span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="shots">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>fisst.app</span></div>
+              <img data-en src="assets/shots/fisst-en-desktop.webp" width="1440" height="900" alt="FISST home page in English" loading="lazy" decoding="async">
+              <img data-ar src="assets/shots/fisst-ar-desktop.webp" width="1440" height="900" alt="صفحة FISST الرئيسية بالعربي" loading="lazy" decoding="async">
+            </div>
+            <div class="phone">
+              <img data-en src="assets/shots/fisst-en-mobile.webp" width="390" height="844" alt="FISST on a phone" loading="lazy" decoding="async">
+              <img data-ar src="assets/shots/fisst-ar-mobile.webp" width="390" height="844" alt="FISST على الموبايل" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </article>
+
+        <!-- Sunbulat Al-Khair -->
+        <article class="proj proj-flip" id="sunbol">
+          <div class="proj-text">
+            <div class="proj-meta">
+              <span class="tag tag-live"><i aria-hidden="true"></i><span data-en>Live</span><span data-ar>شغّال</span></span>
+              <span class="tag"><span data-en>Client project · E-commerce</span><span data-ar>مشروع لعميل · متجر إلكتروني</span></span>
+              <span class="tag">2026</span>
+            </div>
+            <h3><span data-en>Sunbulat Al-Khair</span><span data-ar>سنبلة الخير</span></h3>
+            <p class="proj-lede">
+              <span data-en>An online store for a Jordanian company that prepares food baskets, winter essentials and care packs, delivered anywhere in Jordan.</span>
+              <span data-ar>متجر إلكتروني لشركة أردنية بتجهّز سلال غذائية ومستلزمات شتوية وطرود تنظيف وعناية، وبتوصّلها لأي مكان بالأردن.</span>
+            </p>
+            <ul class="points">
+              <li><span data-en>Ready packs, or build your own pack item by item</span><span data-ar>طرود جاهزة، أو بتبني طردك بنفسك قطعة قطعة</span></li>
+              <li><span data-en>A section for organizations and companies ordering in bulk</span><span data-ar>قسم للمؤسسات والشركات اللي بتطلب بالجملة</span></li>
+              <li><span data-en>An admin panel so the company runs orders, catalog and content on its own</span><span data-ar>لوحة إدارة بتخلّي الشركة تدير الطلبات والمنتجات والمحتوى لحالها</span></li>
+              <li><span data-en>Arabic and English, built for phones first</span><span data-ar>عربي وإنجليزي، ومعمول للموبايل أولاً</span></li>
+            </ul>
+            <p class="role"><span data-en><b>My part:</b> the storefront, the admin panel, hosting and launch in December 2026. Products, prices and photos belong to the company.</span><span data-ar><b>دوري:</b> واجهة المتجر ولوحة الإدارة والاستضافة والإطلاق بكانون الأول 2026. المنتجات والأسعار والصور تبع الشركة.</span></p>
+            <div class="links">
+              <a class="link" href="https://sunbulatalkhair.com" target="_blank" rel="noopener"><span data-en>Visit the store</span><span data-ar>زور المتجر</span><span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="shots">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>sunbulatalkhair.com</span></div>
+              <img data-en src="assets/shots/sunbol-en-desktop.webp" width="1440" height="900" alt="Sunbulat Al-Khair home page in English" loading="lazy" decoding="async">
+              <img data-ar src="assets/shots/sunbol-ar-desktop.webp" width="1440" height="900" alt="صفحة سنبلة الخير الرئيسية بالعربي" loading="lazy" decoding="async">
+            </div>
+            <div class="phone">
+              <img data-en src="assets/shots/sunbol-en-mobile.webp" width="390" height="844" alt="Sunbulat Al-Khair on a phone" loading="lazy" decoding="async">
+              <img data-ar src="assets/shots/sunbol-ar-mobile.webp" width="390" height="844" alt="سنبلة الخير على الموبايل" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </article>
+
+        <!-- VAELORA (text only while it is being redesigned) -->
+        <article class="proj proj-plain" id="vaelora">
+          <div class="proj-text">
+            <div class="proj-meta">
+              <span class="tag tag-wip"><i aria-hidden="true"></i><span data-en>Being redesigned</span><span data-ar>قيد التطوير</span></span>
+              <span class="tag"><span data-en>My product · Web app</span><span data-ar>منتجي · تطبيق ويب</span></span>
+              <span class="tag">2026</span>
+            </div>
+            <h3>VAELORA</h3>
+            <p class="proj-lede">
+              <span data-en>An outdoor companion for Jordan. It reads the forecast hour by hour, tells you the best time and place to walk or run, and records your route on your own device.</span>
+              <span data-ar>رفيق للنشاطات برّا بالأردن. بيقرأ الطقس ساعة بساعة، وبيقلّك أحسن وقت ومكان تمشي أو تركض فيه، وبيسجّل مسارك على جهازك.</span>
+            </p>
+          </div>
+          <ul class="v-grid">
+            <li><b><span data-en>Plan</span><span data-ar>خطّط</span></b><span data-en>A score for every hour, with complete 30, 60 and 90-minute windows</span><span data-ar>تقييم لكل ساعة، ومواعيد كاملة لطلعة 30 أو 60 أو 90 دقيقة</span></li>
+            <li><b><span data-en>Discover</span><span data-ar>اكتشف</span></b><span data-en>30 places and trails across 10 governorates, with maps and elevation</span><span data-ar>30 مكان ومسار بعشر محافظات، مع خرائط وارتفاعات</span></li>
+            <li><b><span data-en>Track</span><span data-ar>سجّل</span></b><span data-en>GPS recording of walks and runs, kept private on the phone</span><span data-ar>تسجيل المشي والركض بالـ GPS، وبضل خاص على الموبايل</span></li>
+            <li><b><span data-en>Ask</span><span data-ar>اسأل</span></b><span data-en>An AI assistant that answers from the app's own data only</span><span data-ar>مساعد ذكي بيجاوب من بيانات التطبيق بس</span></li>
+          </ul>
+          <div class="links v-links">
+            <a class="link" href="https://github.com/hummamyassin/vaelora" target="_blank" rel="noopener"><span data-en>Code on GitHub</span><span data-ar>الكود على GitHub</span><span class="arr" aria-hidden="true">↗</span></a>
+            <p class="note"><span data-en>A new visual identity is on the way. Screens will be added when it ships.</span><span data-ar>في هوية بصرية جديدة جاي. رح تنضاف الصور لما تخلص.</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-num">02</p>
+          <h2><span data-en>About</span><span data-ar>عنّي</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="big">
+              <span data-en>I studied Computer Engineering at Bahçeşehir University in Istanbul and graduated in July 2026. Since then I have been shipping real products and running them: hosting, databases, domains, email, backups and monitoring.</span>
+              <span data-ar>درست هندسة حاسوب بجامعة بهتشه شهير بإسطنبول وتخرّجت بتموز 2026. من وقتها وأنا بطلق منتجات حقيقية وبشغّلها: استضافة، وقواعد بيانات، ودومينات، وإيميل، ونسخ احتياطي، ومراقبة.</span>
+            </p>
+            <p>
+              <span data-en>I am looking for an entry-level role in IT infrastructure, cloud, networking, or technical support and implementation.</span>
+              <span data-ar>بدوّر على وظيفة بداية مسار بالبنية التحتية، أو السحابة، أو الشبكات، أو الدعم الفني والتطبيق.</span>
+            </p>
+          </div>
+          <div class="skills">
+            <div class="skill">
+              <h4><span data-en>Cloud & systems</span><span data-ar>السحابة والأنظمة</span></h4>
+              <p>Linux · SSH · VMs · Cloudflare · Vercel · Neon · Supabase · Firebase</p>
+            </div>
+            <div class="skill">
+              <h4><span data-en>Networking</span><span data-ar>الشبكات</span></h4>
+              <p>TCP/IP · Subnetting · DNS · Firewalls · HTTP/HTTPS</p>
+            </div>
+            <div class="skill">
+              <h4><span data-en>Software</span><span data-ar>البرمجيات</span></h4>
+              <p>TypeScript · Next.js · Python · JavaScript · C/C++ · SQL</p>
+            </div>
+            <div class="skill">
+              <h4><span data-en>Testing & delivery</span><span data-ar>الفحص والنشر</span></h4>
+              <p>Git · GitHub Actions · Playwright · Vitest · Docker basics</p>
+            </div>
+            <div class="skill">
+              <h4><span data-en>AI</span><span data-ar>الذكاء الاصطناعي</span></h4>
+              <p>Claude Code · Codex · Gemini API · Function calling · LLM evaluation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="t-item">
+            <p class="t-when">2026</p>
+            <div>
+              <h4><span data-en>B.Sc. Computer Engineering</span><span data-ar>بكالوريوس هندسة حاسوب</span></h4>
+              <p><span data-en>Bahçeşehir University, Istanbul</span><span data-ar>جامعة بهتشه شهير، إسطنبول</span></p>
+            </div>
+          </div>
+          <div class="t-item">
+            <p class="t-when">2026</p>
+            <div>
+              <h4><span data-en>Cloud Computing Training Program</span><span data-ar>برنامج تدريب الحوسبة السحابية</span></h4>
+              <p><span data-en>The Hope International Education, Amman</span><span data-ar>The Hope International Education، عمّان</span></p>
+            </div>
+          </div>
+          <div class="t-item">
+            <p class="t-when">2026</p>
+            <div>
+              <h4><span data-en>Google certificates</span><span data-ar>شهادات Google</span></h4>
+              <p>IT Support · Project Management · AI Essentials · Generative AI</p>
+            </div>
+          </div>
+          <div class="t-item">
+            <p class="t-when"><span data-en>Languages</span><span data-ar>اللغات</span></p>
+            <div>
+              <h4><span data-en>Arabic, English, Turkish</span><span data-ar>عربي، إنجليزي، تركي</span></h4>
+              <p><span data-en>Native · professional · intermediate</span><span data-ar>اللغة الأم · مستوى مهني · متوسط</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="sec-num">03</p>
+        <h2 class="contact-title"><span data-en>Let's talk.</span><span data-ar>خلّينا نحكي.</span></h2>
+        <p class="contact-sub"><span data-en>The fastest way to reach me is email or WhatsApp.</span><span data-ar>أسرع طريقة توصلّي فيها هي الإيميل أو الواتساب.</span></p>
+        <ul class="channels">
+          <li><a href="mailto:hummam.yassin@gmail.com"><span class="ch-k"><span data-en>Email</span><span data-ar>الإيميل</span></span><span class="ch-v" dir="ltr">hummam.yassin@gmail.com</span><span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://wa.me/962794040227" target="_blank" rel="noopener"><span class="ch-k"><span data-en>WhatsApp</span><span data-ar>واتساب</span></span><span class="ch-v" dir="ltr">+962 79 404 0227</span><span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://linkedin.com/in/hummam-yassin" target="_blank" rel="noopener"><span class="ch-k">LinkedIn</span><span class="ch-v" dir="ltr">in/hummam-yassin</span><span class="arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/hummamyassin" target="_blank" rel="noopener"><span class="ch-k">GitHub</span><span class="ch-v" dir="ltr">hummamyassin</span><span class="arr" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p><span data-en>© 2026 Hummam Yassin</span><span data-ar>© 2026 همام ياسين</span></p>
+      <p><span data-en>Amman, Jordan</span><span data-ar>عمّان، الأردن</span></p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
