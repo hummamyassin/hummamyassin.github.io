@@ -19,7 +19,7 @@
   requestAnimationFrame(function () { document.body.classList.add("ready"); });
 
   if ("IntersectionObserver" in window) {
-    var items = document.querySelectorAll(".proj, .about-grid, .timeline, .channels");
+    var items = document.querySelectorAll(".proj, .more, .about-grid, .timeline, .channels");
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add("shown"); io.unobserve(e.target); }

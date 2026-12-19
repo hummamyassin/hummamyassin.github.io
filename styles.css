@@ -175,6 +175,22 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translate(2px, -2px); }
 .v-links { grid-column: 1 / -1; margin-top: 0; }
 .note { color: var(--ink-3); font-size: 14.5px; }
 
+/* More projects */
+.more { padding-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--line); }
+.more-title { font-size: clamp(24px, 3vw, 32px); margin-bottom: 24px; }
+.more-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card {
+  display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 3vw, 32px);
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  transition: border-color .25s, transform .3s var(--ease);
+}
+.card:hover { border-color: var(--ink-3); }
+.card h4 { font-size: 22px; line-height: 1.25; margin-top: 4px; }
+.card > p { color: var(--ink-2); font-size: 16px; }
+.card .card-role { font-size: 15px; }
+.card-role b { color: var(--ink); font-weight: 600; }
+.card .links { margin-top: auto; padding-top: 6px; }
+
 /* About */
 .about { padding-block: clamp(72px, 10vw, 128px); }
 .about-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 6vw, 88px); }
@@ -248,6 +264,7 @@ html[dir="rtl"] .ch-v { text-align: right; }
   .sec-num { padding-top: 0; }
   .sec-sub { grid-column: 1; }
   .v-grid { grid-template-columns: 1fr; }
+  .more-grid { grid-template-columns: 1fr; }
   .timeline { grid-template-columns: 1fr; }
   .channels a { grid-template-columns: 1fr auto; row-gap: 4px; }
   .ch-k { grid-column: 1 / -1; }
