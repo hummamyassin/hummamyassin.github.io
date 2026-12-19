@@ -189,6 +189,25 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translate(2px, -2px); }
 }
 .phone img { border-radius: 16px; }
 
+/* More screens under each project */
+.strip-wrap { grid-column: 1 / -1; min-width: 0; }
+.strip-wrap + .strip-wrap { margin-top: -8px; }
+.strip-title { font: 500 13px/1.4 var(--f-mono); color: var(--ink-3); margin-bottom: 12px; }
+html[lang="ar"] .strip-title { font-family: var(--f-ar); font-size: 14px; }
+.strip {
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; overscroll-behavior-x: contain;
+  padding-bottom: 12px; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.strip a {
+  flex: 0 0 auto; width: clamp(260px, 31%, 400px); scroll-snap-align: start; text-decoration: none;
+  border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--paper);
+}
+.strip img { width: 100%; height: auto; transition: transform .5s var(--ease); }
+.strip-phones a { width: clamp(150px, 17%, 200px); }
+.strip-phones img { aspect-ratio: 390 / 760; object-fit: cover; object-position: top; }
+.strip a:hover img { transform: scale(1.03); }
+.strip a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
 .proj-plain { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
 .v-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .v-grid li { background: var(--paper); padding: 22px; display: grid; gap: 6px; color: var(--ink-2); font-size: 15.5px; }
